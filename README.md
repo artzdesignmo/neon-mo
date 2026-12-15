@@ -1,4 +1,4 @@
-# Neon Mo
+# Neon
 
 **A neon sign studio that glows as you type — free, offline, single HTML file.**
 
