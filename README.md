@@ -25,9 +25,9 @@ Type any text and watch it become a glowing neon sign: pick a tube font, a neon 
 - **EN / 繁中** interface, **white / silver / black** themes (saved in localStorage), sign auto-saved in localStorage
 - **Zero dependencies, zero network calls** for the sign itself (fonts load from Google Fonts with system fallbacks)
 
-## OpenX Pro
+## MGL Pro
 
-Rainbow cycle animation and 2048px HD export are OpenX Pro features, unlocked with a shared OpenX Pro key on this device. Everything else is free forever.
+Rainbow cycle animation and 2048px HD export are MGL Pro features, unlocked with a shared MGL Pro key on this device. Everything else is free forever.
 
 ## Use it
 
