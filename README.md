@@ -8,7 +8,7 @@ Type any text and watch it become a glowing neon sign: pick a tube font, a neon 
 
 > Add `screenshot.png` (a screenshot of the app) to this repo — the demo image goes here once uploaded.
 
-![Neon Mo demo](screenshot.png)
+![Neon demo](screenshot.png)
 
 ## Features
 
